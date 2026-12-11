@@ -1,0 +1,79 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calcul de moyenne BTS SIO | Enzo Lieffroy</title><link rel="stylesheet" href="projets.css"></head><body><nav class="top"><a href="../index.html#projets">← Retour aux projets</a><span>ENZO LIEFFROY / BTS SIO</span></nav><main class="wrap"><div class="hero"><span class="eyebrow">PORTFOLIO / RÉALISATION</span><h1>Calcul de moyenne BTS SIO</h1><span class=tag>C#</span><span class=tag>Console</span><p>Saisie de six notes et calcul de moyenne.</p></div><div class="panels"><div class="panel"><h2>Compétences travaillées</h2><p>Variables, conversions, calculs et conditions.</p></div><div class="panel"><h2>Réalisation et bilan</h2><p>Affichage d’une décision selon les seuils du TP.</p></div></div><h2>Code source</h2><pre>using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace tp3
+{
+    internal class Program
+    {
+        
+        static void Main()
+        {
+            string nom;
+            string prenom;
+
+            double cultureGenerale;
+            double anglais;
+            double maths;
+            double cejm;
+            double informatique;
+            double projet;
+            double moyenne;
+
+            Console.WriteLine(&quot;===== RELEVE DE NOTES BTS SIO =====&quot;);
+            Console.WriteLine();
+
+            Console.Write(&quot;Nom : &quot;);
+            nom = Console.ReadLine();
+
+            Console.Write(&quot;Prenom : &quot;);
+            prenom = Console.ReadLine();
+
+            Console.WriteLine();
+            Console.WriteLine(&quot;Entrez les notes :&quot;);
+
+            Console.Write(&quot;Culture generale : &quot;);
+            cultureGenerale = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write(&quot;Anglais : &quot;);
+            anglais = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write(&quot;Mathematiques : &quot;);
+            maths = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write(&quot;CEJM : &quot;);
+            cejm = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write(&quot;Informatique : &quot;);
+            informatique = Convert.ToDouble(Console.ReadLine());
+
+            Console.Write(&quot;Projet : &quot;);
+            projet = Convert.ToDouble(Console.ReadLine());
+
+            moyenne = (cultureGenerale + anglais + maths +
+                       cejm + informatique + projet) / 6;
+
+            Console.WriteLine();
+            Console.WriteLine(&quot;===== RESULTAT =====&quot;);
+            Console.WriteLine(&quot;Nom : &quot; + nom);
+            Console.WriteLine(&quot;Prenom : &quot; + prenom);
+            Console.WriteLine(&quot;Moyenne : &quot; + moyenne.ToString(&quot;0.00&quot;) + &quot; / 20&quot;);
+
+            if (moyenne &lt; 8)
+            {
+                Console.WriteLine(&quot;Decision : Redoublement&quot;);
+            }
+            else if (moyenne &lt; 10)
+            {
+                Console.WriteLine(&quot;Decision : Rattrapage&quot;);
+            }
+            else
+            {
+                Console.WriteLine(&quot;Decision : Admis&quot;);
+            }
+        }
+    }
+}
+</pre><a class="btn" href="moyenne.cs" download>Télécharger le code C#</a><div class="actions"><a class="btn" href="../index.html#projets">← Tous les projets</a></div></main><footer>Enzo Lieffroy · BTS SIO</footer></body></html>

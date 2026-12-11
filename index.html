@@ -1,0 +1,1204 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio - Enzo Lieffroy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ecran de chargement -->
+
+    <div id="chargement">
+        <div class="chargement-cercle"></div>
+        <h2>INITIALISATION DU SYSTÈME</h2>
+        <p>Chargement du portfolio...</p>
+        <div class="chargement-barre"></div>
+    </div>
+
+    <div id="halo-souris"></div>
+    <div id="progression-page"></div>
+
+    <button id="retour-haut" aria-label="Retour en haut">
+        ↑
+    </button>
+
+
+    <!-- Menu de navigation -->
+
+    <header>
+
+        <h1>Enzo Lieffroy</h1>
+
+        <nav>
+
+            <a href="#accueil">Accueil</a>
+            <a href="#presentation">Présentation</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#cv">Mon CV</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#synthese">Synthèse E4</a>
+            <a href="#veille">Veille</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Accueil -->
+
+    <section id="accueil">
+
+        <canvas id="reseau"></canvas>
+
+        <div class="reseau-ia">
+            <div class="cercle cercle1"></div>
+            <div class="cercle cercle2"></div>
+            <div class="cercle cercle3"></div>
+        </div>
+
+        <div class="accueil-contenu">
+
+            <p class="intro">
+                BIENVENUE SUR MON PORTFOLIO
+            </p>
+
+            <h2>Enzo Lieffroy</h2>
+
+            <h3 class="texte-animation">
+
+                <span id="texte-dynamique">
+                    Étudiant en BTS SIO
+                </span>
+
+                <span class="curseur-texte">|</span>
+
+            </h3>
+
+            <p class="description">
+
+                Passionné par l'informatique, les nouvelles technologies
+                et la cybersécurité, je vous invite à découvrir mon
+                parcours, mes compétences et mes différentes réalisations.
+
+            </p>
+
+            <a href="#projets" class="bouton">
+
+                <i data-lucide="folder-code"></i>
+                Mes projets
+
+            </a>
+
+            <a href="#cv" class="bouton-secondaire">
+
+                <i data-lucide="file-user"></i>
+                Mon CV
+
+            </a>
+
+            <a href="#contact" class="bouton-secondaire">
+
+                <i data-lucide="mail"></i>
+                Me contacter
+
+            </a>
+
+        </div>
+
+        <div class="systeme">
+
+            <span class="point"></span>
+            SYSTEM ONLINE
+
+        </div>
+
+    </section>
+
+
+    <!-- Presentation personnelle -->
+
+    <section id="presentation">
+
+        <h2>À propos de moi</h2>
+
+        <p class="sous-titre">
+            Découvrez ma personnalité et mes ambitions.
+        </p>
+
+        <div class="presentation-contenu">
+
+            <div class="photo">
+
+                <i data-lucide="user-round"></i>
+                <p>Enzo Lieffroy</p>
+
+            </div>
+
+            <div class="presentation-texte">
+
+                <h3>
+
+                    <i data-lucide="user-round"></i>
+                    Qui suis-je ?
+
+                </h3>
+
+                <p>
+
+                    Je m'appelle Enzo Lieffroy et je suis actuellement
+                    étudiant en première année de BTS SIO
+                    (Services informatiques aux organisations).
+
+                </p>
+
+                <p>
+
+                    Titulaire d'un baccalauréat professionnel MELEC,
+                    j'ai décidé de poursuivre mes études dans le domaine
+                    de l'informatique afin de développer mes connaissances
+                    techniques.
+
+                </p>
+
+                <h3>
+
+                    <i data-lucide="target"></i>
+                    Mon objectif professionnel
+
+                </h3>
+
+                <p>
+
+                    Mon objectif est de poursuivre mes études dans
+                    le domaine de la cybersécurité afin de participer
+                    à la protection des systèmes informatiques
+                    et des données.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Terminal informatique -->
+
+        <div class="terminal">
+
+            <div class="terminal-entete">
+
+                <span class="pastille rouge"></span>
+                <span class="pastille jaune"></span>
+                <span class="pastille verte"></span>
+
+                <span>enzo@portfolio — bash</span>
+
+            </div>
+
+            <div class="terminal-contenu">
+
+                <pre id="terminal-texte"></pre>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Parcours scolaire -->
+
+    <section id="parcours">
+
+        <h2>Mon parcours</h2>
+
+        <p class="sous-titre">
+            Mon évolution scolaire et mes objectifs professionnels.
+        </p>
+
+        <div class="frise">
+
+            <div class="frise-etape">
+
+                <span class="frise-point"></span>
+
+                <span class="technologie">
+                    DIPLÔME OBTENU
+                </span>
+
+                <h3>
+
+                    <i data-lucide="graduation-cap"></i>
+                    Bac professionnel MELEC
+
+                </h3>
+
+                <p>
+
+                    Métiers de l'électricité et de ses
+                    environnements connectés.
+
+                </p>
+
+            </div>
+
+
+            <div class="frise-etape">
+
+                <span class="frise-point"></span>
+
+                <span class="technologie">
+                    FORMATION ACTUELLE
+                </span>
+
+                <h3>
+
+                    <i data-lucide="monitor"></i>
+                    BTS SIO - Option SISR
+
+                </h3>
+
+                <p>
+
+                    Services informatiques aux organisations.
+                    Actuellement en première année.
+
+                </p>
+
+                <p>Lycée Pasteur Mont-Roland</p>
+
+            </div>
+
+
+            <div class="frise-etape">
+
+                <span class="frise-point"></span>
+
+                <span class="technologie">
+                    OBJECTIF FUTUR
+                </span>
+
+                <h3>
+
+                    <i data-lucide="shield-check"></i>
+                    Cybersécurité
+
+                </h3>
+
+                <p>
+
+                    Poursuite d'études et spécialisation
+                    dans la sécurité informatique.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Curriculum Vitae -->
+
+    <section id="cv">
+
+        <canvas id="reseau-cv"></canvas>
+
+        <div class="reseau-ia">
+
+            <div class="cercle cercle1"></div>
+            <div class="cercle cercle2"></div>
+            <div class="cercle cercle3"></div>
+
+        </div>
+
+        <h2>Mon curriculum vitae</h2>
+
+        <p class="sous-titre">
+            Découvrez mon parcours et mes expériences professionnelles.
+        </p>
+
+        <div class="cv-carte">
+
+            <div class="cv-entete">
+
+                <i data-lucide="file-user"></i>
+
+                <div>
+
+                    <h3>Enzo Lieffroy</h3>
+
+                    <p>BTS SIO - Option SISR</p>
+
+                    <span class="technologie">
+                        CURRICULUM VITAE
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Profil -->
+
+            <div class="cv-rubrique">
+
+                <i data-lucide="user-round"></i>
+
+                <div>
+
+                    <h3>Mon profil</h3>
+
+                    <p>
+
+                        Étudiant en BTS SIO, intéressé par les réseaux,
+                        les systèmes, la maintenance informatique
+                        et la cybersécurité.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Formation -->
+
+            <div class="cv-rubrique">
+
+                <i data-lucide="graduation-cap"></i>
+
+                <div>
+
+                    <h3>Formation</h3>
+
+                    <p>BTS SIO - Option SISR</p>
+
+                    <p>Lycée Pasteur Mont-Roland</p>
+
+                    <p>Baccalauréat professionnel MELEC</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Experiences professionnelles -->
+
+            <div class="cv-rubrique">
+
+                <i data-lucide="briefcase"></i>
+
+                <div>
+
+                    <h3>Expériences professionnelles</h3>
+
+                    <p>
+
+                        Stages dans les domaines de l'électricité,
+                        de la domotique et du graphisme.
+
+                    </p>
+
+                    <p>
+
+                        Retrouvez le détail de mes expériences
+                        dans mon CV complet ci-dessous.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Competences techniques -->
+
+            <div class="cv-rubrique">
+
+                <i data-lucide="shield-check"></i>
+
+                <div>
+
+                    <h3>Compétences techniques</h3>
+
+                    <p>
+
+                        Réseaux, adressage IP, Windows, Linux,
+                        maintenance informatique et câblage.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Centres d'interet -->
+
+            <div class="cv-rubrique">
+
+                <i data-lucide="heart"></i>
+
+                <div>
+
+                    <h3>Centres d'intérêt</h3>
+
+                    <p>
+
+                        Informatique, réseaux, nouvelles technologies
+                        et matériel informatique.
+
+                    </p>
+
+                    <p>
+
+                        Musculation : pratique sportive régulière,
+                        discipline et dépassement de soi.
+
+                    </p>
+
+                    <p>
+
+                        Vente de vêtements en ligne à titre professionnel :
+                        gestion des ventes, relation client, commerce
+                        électronique et développement entrepreneurial.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Lecteur PDF -->
+
+            <div class="cv-document">
+
+                <div class="cv-document-entete">
+
+                    <i data-lucide="file-text"></i>
+
+                    CV_Enzo_Lieffroy.pdf
+
+                    <span class="point"></span>
+
+                </div>
+
+                <iframe
+                    src="CV_Enzo_Lieffroy.pdf#view=FitH"
+                    title="CV Enzo Lieffroy"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+
+            <!-- Boutons CV -->
+
+            <div class="cv-boutons">
+
+                <a href="CV_Enzo_Lieffroy.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="bouton-secondaire">
+
+                    <i data-lucide="eye"></i>
+                    Consulter mon CV
+
+                </a>
+
+                <a href="CV_Enzo_Lieffroy.pdf"
+                   download
+                   class="bouton">
+
+                    <i data-lucide="download"></i>
+                    Télécharger mon CV
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Competences informatiques -->
+
+    <section id="competences">
+
+        <h2>Mes compétences</h2>
+
+        <p class="sous-titre">
+
+            Les technologies et outils que j'apprends à maîtriser.
+
+        </p>
+
+        <div class="competences-grille">
+
+            <div class="carte">
+
+                <i data-lucide="code"></i>
+
+                <h3>HTML</h3>
+
+                <p>Création et structuration de pages web.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="palette"></i>
+
+                <h3>CSS</h3>
+
+                <p>Mise en page et design de sites internet.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="file-code"></i>
+
+                <h3>C#</h3>
+
+                <p>Développement d'applications informatiques.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="network"></i>
+
+                <h3>Réseaux informatiques</h3>
+
+                <p>Configuration et compréhension des réseaux.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="box"></i>
+
+                <h3>VirtualBox</h3>
+
+                <p>Création et configuration de machines virtuelles.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="monitor"></i>
+
+                <h3>Visual Studio</h3>
+
+                <p>Développement et création d'applications.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="terminal"></i>
+
+                <h3>Linux</h3>
+
+                <p>Utilisation du terminal et administration système.</p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="database"></i>
+
+                <h3>SQL</h3>
+
+                <p>Découverte et gestion des bases de données.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Mes projets et travaux pratiques -->
+
+    <section id="projets">
+
+        <h2>Mes projets et TP</h2>
+
+        <p class="sous-titre">
+            Mes réalisations en BTS SIO
+        </p>
+
+        <div class="projets-grille">
+
+
+            <!-- Projet 1 -->
+
+            <article class="projet">
+
+                <i data-lucide="monitor"></i>
+
+                <h3>Administration Windows et réseau</h3>
+
+                <span class="technologie">
+                    Windows · VirtualBox · IPv4
+                </span>
+
+                <p>
+
+                    Installation de Windows 10 en machine virtuelle,
+                    observation des processus et identification
+                    des paramètres réseau.
+
+                </p>
+
+                <p>
+
+                    <strong>Compétences :</strong>
+                    Gestionnaire des tâches, whoami, ipconfig,
+                    DNS et passerelle.
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/reseau.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+
+            <!-- Projet 2 -->
+
+            <article class="projet">
+
+                <i data-lucide="shield-check"></i>
+
+                <h3>Configuration et sécurité Windows</h3>
+
+                <span class="technologie">
+                    Windows · NTFS · VirtualBox
+                </span>
+
+                <p>
+
+                    Configuration des comptes, du pare-feu,
+                    de Defender et des stratégies locales.
+
+                </p>
+
+                <p>
+
+                    <strong>Compétences :</strong>
+                    Permissions NTFS, comptes locaux et journaux
+                    de sécurité (événement 4625).
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/securite.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+
+            <!-- Projet 3 -->
+
+            <article class="projet">
+
+                <i data-lucide="gamepad-2"></i>
+
+                <h3>Classement de joueurs</h3>
+
+                <span class="technologie">
+                    C# · Console
+                </span>
+
+                <p>
+
+                    Programme qui analyse les scores,
+                    les performances et les points de classement.
+
+                </p>
+
+                <p>
+
+                    <strong>Compétences :</strong>
+                    Conditions if/else, opérateur &amp;&amp; et switch.
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/classement.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+
+            <!-- Projet 4 -->
+
+            <article class="projet">
+
+                <i data-lucide="calculator"></i>
+
+                <h3>Calcul de moyenne BTS SIO</h3>
+
+                <span class="technologie">
+                    C# · Console
+                </span>
+
+                <p>
+
+                    Saisie de six notes, calcul de la moyenne
+                    et affichage d'une décision selon les seuils du TP.
+
+                </p>
+
+                <p>
+
+                    <strong>Compétences :</strong>
+                    Variables, conversions, calculs et conditions.
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/moyenne.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+
+            <!-- Projet 5 -->
+
+            <article class="projet">
+
+                <i data-lucide="dice-5"></i>
+
+                <h3>Brawldice</h3>
+
+                <span class="technologie">
+                    C# · WPF · XAML
+                </span>
+
+                <p>
+
+                    Création d'une interface de jeu de dés avec
+                    accueil, règles, points de vie et réinitialisation.
+
+                </p>
+
+                <p>
+
+                    <strong>Compétences :</strong>
+                    Navigation, événements Click et mise à jour
+                    des TextBlock.
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/brawldice.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+
+            <!-- Projet 6 -->
+
+            <article class="projet">
+
+                <i data-lucide="server"></i>
+
+                <h3>Installation et configuration de GLPI</h3>
+
+                <span class="technologie">
+                    Debian · MariaDB · Apache · GLPI
+                </span>
+
+                <p>
+
+                    Déploiement de GLPI, gestion du parc informatique
+                    et suivi des tickets.
+
+                </p>
+
+                <a class="bouton-secondaire"
+                   href="projets/glpi.html">
+
+                    Consulter le projet
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOUVELLE SECTION : Tableau de synthese E4 -->
+
+    <section id="synthese"
+        style="padding:80px 10%;
+        background:radial-gradient(ellipse at center,#321450,#100b20);
+        border-top:1px solid #a855f7;">
+
+        <h2>Tableau de synthèse E4</h2>
+
+        <p class="sous-titre">
+
+            BTS SIO — Tableau de synthèse des réalisations professionnelles
+
+        </p>
+
+        <div class="contact-carte"
+             style="max-width:800px;
+             box-shadow:0 0 30px #9333ea66;">
+
+            <i data-lucide="file-spreadsheet"></i>
+
+            <h3>Annexe 6-1 — Épreuve E4</h3>
+
+            <span class="technologie">
+
+                DOCUMENT OFFICIEL D'EXAMEN
+
+            </span>
+
+            <p>
+
+                Tableau des réalisations professionnelles
+                et des compétences mises en œuvre
+                dans le cadre du BTS SIO.
+
+            </p>
+
+            <p>
+
+                Ce document permet de consulter les compétences
+                et les réalisations professionnelles présentées
+                dans le cadre de l'épreuve.
+
+            </p>
+
+            <a class="bouton"
+               href="synthese/index.html">
+
+                <i data-lucide="eye"></i>
+                Consulter le tableau
+
+            </a>
+
+            <a class="bouton-secondaire"
+               href="synthese/Tableau_synthese_E4.xlsx"
+               download>
+
+                <i data-lucide="download"></i>
+                Télécharger le fichier Excel
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Veille technologique -->
+
+    <section id="veille">
+
+        <h2>Veille technologique</h2>
+
+        <p class="sous-titre">
+
+            Suivre les innovations et les évolutions informatiques.
+
+        </p>
+
+        <div class="veille-principale">
+
+            <i data-lucide="brain-circuit"></i>
+
+            <span class="technologie">
+
+                INTELLIGENCE ARTIFICIELLE
+
+            </span>
+
+            <h3>
+
+                L'intelligence artificielle dans la cybersécurité
+
+            </h3>
+
+            <p>
+
+                Ma veille technologique porte sur l'utilisation
+                de l'intelligence artificielle dans le domaine
+                de la cybersécurité.
+
+                Je m'intéresse aux nouvelles méthodes de protection
+                informatique, à la détection des cyberattaques
+                et aux risques liés à l'IA.
+
+            </p>
+
+        </div>
+
+        <div class="competences-grille">
+
+            <div class="carte">
+
+                <i data-lucide="scan-eye"></i>
+
+                <h3>Détection des menaces</h3>
+
+                <p>
+
+                    Utilisation de l'intelligence artificielle
+                    pour identifier les comportements suspects
+                    et les cyberattaques.
+
+                </p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="shield-check"></i>
+
+                <h3>Protection des données</h3>
+
+                <p>
+
+                    Découverte des technologies permettant
+                    d'améliorer la sécurité des informations
+                    et des systèmes informatiques.
+
+                </p>
+
+            </div>
+
+
+            <div class="carte">
+
+                <i data-lucide="shield-alert"></i>
+
+                <h3>Risques liés à l'IA</h3>
+
+                <p>
+
+                    Étude des nouvelles menaces liées à
+                    l'intelligence artificielle, notamment
+                    le phishing et les contenus frauduleux.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Sources de veille -->
+
+        <h3 class="titre-sources">
+
+            Mes sources de veille
+
+        </h3>
+
+        <div class="sources">
+
+            <a href="https://cyber.gouv.fr/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="shield"></i>
+                ANSSI
+
+            </a>
+
+            <a href="https://www.cert.ssi.gouv.fr/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="shield-alert"></i>
+                CERT-FR
+
+            </a>
+
+            <a href="https://www.cnil.fr/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <i data-lucide="lock-keyhole"></i>
+                CNIL
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Me contacter</h2>
+
+        <p class="sous-titre">
+
+            Une question concernant mon parcours ou mes projets ?
+            N'hésitez pas à me contacter.
+
+        </p>
+
+        <div class="contact-carte">
+
+            <i data-lucide="mail"></i>
+
+            <h3>Envoyez-moi un message</h3>
+
+            <p>lieffroyenzo4@gmail.com</p>
+
+<!-- Réseaux professionnels -->
+
+
+<div class="reseaux-sociaux">
+
+    <a href="https://www.linkedin.com/in/enzo-lieffroy-6520482a8"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="bouton-secondaire">
+
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9A1.55 1.55 0 0 0 3.55 22h16.9A1.55 1.55 0 0 0 22 20.45V3.55A1.55 1.55 0 0 0 20.45 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM19 19h-3v-5c0-1.2-.4-2-1.5-2S13 12.8 13 14v5h-3V9h3v1.4c.5-.9 1.4-1.6 2.8-1.6 2.1 0 3.2 1.3 3.2 4z"/>
+        </svg>
+
+        Mon LinkedIn
+
+    </a>
+
+    <a href="https://github.com/enzolfrry"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="bouton-secondaire">
+
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.65 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75z"/>
+        </svg>
+
+        Mon GitHub
+
+    </a>
+
+</div>
+
+<form action="https://formsubmit.co/lieffroyenzo4@gmail.com"
+      method="POST"
+      class="formulaire-contact">
+
+    <input type="hidden" name="_subject"
+           value="Nouveau message - Portfolio">
+
+    <label for="nom">Votre nom</label>
+
+    <input type="text" id="nom" name="nom"
+           placeholder="Nom et prénom" required>
+
+    <label for="email">Votre adresse e-mail</label>
+
+    <input type="email" id="email" name="email"
+           placeholder="Votre adresse e-mail" required>
+
+    <label for="objet">Objet du message</label>
+
+    <input type="text" id="objet" name="objet"
+           placeholder="Objet" required>
+
+    <label for="message">Votre message</label>
+
+    <textarea id="message" name="message" rows="6"
+              placeholder="Écrivez votre message ici..."
+              required></textarea>
+
+    <button type="submit" class="bouton">
+        <i data-lucide="send"></i>
+        Envoyer le message
+    </button>
+
+</form>
+
+
+
+    <!-- Pied de page -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Enzo Lieffroy — Portfolio BTS SIO
+
+        </p>
+
+        <p class="footer-info">
+
+            Conçu en HTML, CSS et JavaScript.
+
+        </p>
+
+        <div class="footer-systeme">
+
+            <span class="point"></span>
+            SYSTEM OPERATIONAL
+
+        </div>
+
+    </footer>
+
+
+    <!-- Icones et animations -->
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

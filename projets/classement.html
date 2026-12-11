@@ -1,0 +1,84 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Classement de joueurs | Enzo Lieffroy</title><link rel="stylesheet" href="projets.css"></head><body><nav class="top"><a href="../index.html#projets">← Retour aux projets</a><span>ENZO LIEFFROY / BTS SIO</span></nav><main class="wrap"><div class="hero"><span class="eyebrow">PORTFOLIO / RÉALISATION</span><h1>Classement de joueurs</h1><span class=tag>C#</span><span class=tag>Console</span><p>Analyse des scores et des performances.</p></div><div class="panels"><div class="panel"><h2>Compétences travaillées</h2><p>Conditions if/else, opérateurs logiques et switch.</p></div><div class="panel"><h2>Réalisation et bilan</h2><p>Exercice de programmation en console.</p></div></div><h2>Code source</h2><pre>using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TP2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+
+            Console.Write(&quot;Avez-vous gagné ? (o/n) : &quot;);
+            string gagne = Console.ReadLine();
+
+            Console.Write(&quot;Nombre de kills : &quot;);
+            int kills = int.Parse(Console.ReadLine());
+
+            if (gagne == &quot;o&quot; &amp;&amp; kills &gt;= 10)
+            {
+                Console.WriteLine(&quot;Performance MVP ! +50 points bonus&quot;);
+            }
+
+            Console.Write(&quot;Score Bleu : &quot;);
+            int bleu = int.Parse(Console.ReadLine());
+
+            Console.Write(&quot;Score Rouge : &quot;);
+            int rouge = int.Parse(Console.ReadLine());
+
+            if (bleu &gt; rouge)
+            {
+                Console.WriteLine(&quot;L&#x27;équipe Bleue remporte la manche !&quot;);
+            }
+            else
+            {
+                Console.WriteLine(&quot;L&#x27;équipe Rouge remporte la manche !&quot;);
+            }
+
+            if (bleu &gt; rouge)
+            {
+                Console.WriteLine(&quot;Bleu gagne !&quot;);
+            }
+            else
+            {
+                if (rouge &gt; bleu)
+                {
+                    Console.WriteLine(&quot;Rouge gagne !&quot;);
+                }
+                else
+                {
+                    Console.WriteLine(&quot;Manche nulle, égalité parfaite !&quot;);
+                }
+            }
+
+            Console.WriteLine(&quot;Points de classement : &quot;);
+            int points = int.Parse(Console.ReadLine());
+
+            int palier = points / 1000;
+
+            switch (palier)
+            {
+                case 0:
+                    Console.WriteLine(&quot;Rang : Bronze&quot;);
+                    break;
+
+                case 1:
+                    Console.WriteLine(&quot;Rang : Argent&quot;);
+                    break;
+
+                case 2:
+                    Console.WriteLine(&quot;Rang : Or&quot;);
+                    break;
+                    
+                case 3:
+                    Console.WriteLine(&quot;Rang : Platine&quot;);
+                    break;
+
+            }
+        }
+        }
+}
+    
+        </pre><a class="btn" href="classement.cs" download>Télécharger le code C#</a><div class="actions"><a class="btn" href="../index.html#projets">← Tous les projets</a></div></main><footer>Enzo Lieffroy · BTS SIO</footer></body></html>
